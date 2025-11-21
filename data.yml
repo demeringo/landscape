@@ -74,6 +74,16 @@ categories:
             logo: cloudscanner.svg
             extra:
               documentation_url: https://boavizta.github.io/cloud-scanner/
+              summary_personas: SREs, Cloud Architects, Platform Engineers, DevOps Engineer
+              summary_tags: Methodology:Model-based, Model:BoaviztaAPI, Output:gwp, Output:pe, Output:adp, Methodology:Location-based, input:cpu-usage-metrics
+              summary_use_case: >-
+                Some extra info.
+              summary_business_use_case: >-
+                Other extra info.
+              summary_release_rate: 
+              summary_integrations: >-
+                AWS EC2, AWS storage
+              summary_intro_url: https://demeringo.github.io/cloud-scanner-intro/
 
           - item:
             name: Green Cost Explorer for AWS
